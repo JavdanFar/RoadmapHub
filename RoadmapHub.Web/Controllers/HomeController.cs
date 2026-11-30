@@ -1,5 +1,5 @@
 using Microsoft.AspNetCore.Mvc;
-using RoadmapHub.Web.Models;
+using RoadmapHub.Web.Models.ViewModels;
 using System.Diagnostics;
 
 namespace RoadmapHub.Web.Controllers

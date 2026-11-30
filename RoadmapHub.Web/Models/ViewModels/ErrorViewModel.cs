@@ -1,4 +1,4 @@
-namespace RoadmapHub.Web.Models
+namespace RoadmapHub.Web.Models.ViewModels
 {
     public class ErrorViewModel
     {
