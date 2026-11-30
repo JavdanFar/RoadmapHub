@@ -1,3 +1,4 @@
 <Solution>
+  <Project Path="RoadmapHub.Tests/RoadmapHub.Tests.csproj" />
   <Project Path="RoadmapHub.Web/RoadmapHub.Web.csproj" />
 </Solution>
