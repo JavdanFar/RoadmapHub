@@ -1,0 +1,34 @@
+﻿@model RoadmapHub.Web.Models.ViewModels.RoadmapInputModel
+
+<h2>Add New Roadmap</h2>
+
+<form method="post" asp-action="Create" asp-controller="Roadmaps">
+
+    <div asp-validation-summary="All" class="text-danger"></div>
+
+    <div>
+        <label asp-for="Title">Title:</label>
+        <input asp-for="Title" />
+        <span asp-validation-for="Title" class="text-danger"></span>
+    </div>
+
+    <div>
+        <label asp-for="Description">Description:</label>
+        <textarea asp-for="Description"></textarea>
+        <span asp-validation-for="Description" class="text-danger"></span>
+    </div>
+
+    <div>
+        <label asp-for="PhaseCount">Phase Count:</label>
+        <input asp-for="PhaseCount" />
+        <span asp-validation-for="PhaseCount" class="text-danger"></span>
+    </div>
+
+    <div>
+        <label asp-for="IsPublished">Is Published:</label>
+        <input asp-for="IsPublished" />
+        <span asp-validation-for="IsPublished" class="text-danger"></span>
+    </div>
+
+    <button type="submit">Add</button>
+</form>

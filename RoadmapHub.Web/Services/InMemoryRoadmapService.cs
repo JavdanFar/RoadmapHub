@@ -19,4 +19,9 @@ public class InMemoryRoadmapService : IRoadmapService
         return _roadmaps.FirstOrDefault(roadmap => roadmap.ToLower().Replace(" ", "-") == slug);
     }
 
+    public void Add(string title)
+    {
+        _roadmaps.Add(title);
+    }
+
 }

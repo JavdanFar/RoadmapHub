@@ -1,7 +1,13 @@
 ﻿@model List<string>
 
+<a asp-controller="Roadmaps" asp-action="Create">Add New Roadmap</a>
 
 <h1>Knowledge</h1>
+
+@if (TempData["Success"] is string message)
+{
+    <div class="alert alert-success">@message</div>
+}
 
 <ul>
     @foreach (var roadmap in Model)
